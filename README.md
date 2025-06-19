@@ -8,27 +8,27 @@
 <!-- tech stack -->
 
 <p align="center">
-<img src="https://github.com/keqing77/photo/blob/main/svg/dynami/js-icon.svg" alt="js-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/keqing77/photo/blob/main/svg/dynami/ts-icon.svg" alt="ts-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/keqing77/photo/blob/main/svg/dynami/jest-icon.svg" alt="jest-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/keqing77/photo/blob/main/svg/dynami/react-icon.svg" alt="react-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/keqing77/photo/blob/main/svg/dynami/redux-icon.svg" alt="redux-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/keqing77/photo/blob/main/svg/dynami/graphql-icon.svg" alt="graphql-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/keqing77/photo/blob/main/svg/dynami/webpack-icon.svg" alt="webpack-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/keqing77/photo/blob/main/svg/dynami/github-icon.svg" alt="github-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/keqing77/photo/blob/main/svg/dynami/aws-icon.svg" alt="aws-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/keqing77/photo/blob/main/svg/dynami/docker-icon.svg" alt="docker-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/js-icon.svg" alt="js-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/ts-icon.svg" alt="ts-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/jest-icon.svg" alt="jest-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/react-icon.svg" alt="react-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/redux-icon.svg" alt="redux-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/graphql-icon.svg" alt="graphql-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/webpack-icon.svg" alt="webpack-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/github-icon.svg" alt="github-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/aws-icon.svg" alt="aws-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/docker-icon.svg" alt="docker-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/keqing77/photo/main/svg/webp/js.webp" width="100" alt="javascript">
-  <img src="https://raw.githubusercontent.com/keqing77/photo/main/svg/webp/python.webp" width="100" alt="python">
-  <img src="https://raw.githubusercontent.com/keqing77/photo/main/svg/webp/react.webp" width="100" alt="react">
-  <img src="https://raw.githubusercontent.com/keqing77/photo/main/svg/webp/vue.webp" width="100" alt="vue">
-  <img src="https://raw.githubusercontent.com/keqing77/photo/main/svg/webp/github.webp" width="100" alt="github">
-  <img src="https://raw.githubusercontent.com/keqing77/photo/main/svg/webp/vscode.webp" width="100"  alt="vscode">
+  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/js.webp" width="100" alt="javascript">
+  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/python.webp" width="100" alt="python">
+  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/react.webp" width="100" alt="react">
+  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/vue.webp" width="100" alt="vue">
+  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/github.webp" width="100" alt="github">
+  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/vscode.webp" width="100"  alt="vscode">
    <br><br>
-  <img src="https://github.com/keqing77/photo/blob/main/svg/webp/goland.gif" width="300" alt="goland">
+  <img src="https://github.com/sirius0486/photo/blob/main/svg/webp/goland.gif" width="300" alt="goland">
 </p>
 <br>
 
@@ -42,7 +42,7 @@
 ### 🤺 About Me
 
 <img align="right" width="88" src="https://media.git.realestate.com.au/user/4780/files/d6ab3ad2-47a2-42b9-ad9f-fcd385cda9cc" />
-<p>&emsp;&emsp;Hi, there 👏🏻 This is Keqing, a web developer 👨🏻‍💻</p>
+<p>&emsp;&emsp;Hi, there 👏🏻 This is Sirius, a web developer 👨🏻‍💻</p>
 <p>&emsp;&emsp;A passionate fan of programming, animate, movie, and traveling.</p>
 <p>&emsp;&emsp;I am passionate about computer science and the IT industry, aspiring to become an excellent independent developer.</p>
 <p>&emsp;&emsp;I want to write code until the world is filled with love.❤️</p>
@@ -61,9 +61,9 @@
 <table>
   <tr style="padding: 0">
     <!-- GitHub Stats Card -->  
-    <td valign="top"><img height="200" src="https://github-readme-stats.vercel.app/api?username=keqing77&show_icons=true&theme=vue"/></td>
+    <td valign="top"><img height="200" src="https://github-readme-stats.vercel.app/api?username=sirius0486&show_icons=true&theme=vue"/></td>
     <!-- GitHub Top Language Card -->
-    <td valign="top"><img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keqing77&layout=compact&hide=html&custom_title=Top%20Languages"/></td>
+    <td valign="top"><img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirius0486&layout=compact&hide=html&custom_title=Top%20Languages"/></td>
   </tr>
 </table>
 
