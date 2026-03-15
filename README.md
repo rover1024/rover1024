@@ -42,7 +42,7 @@
 ### 🤺 About Me
 
 <img align="right" width="88" src="https://media.git.realestate.com.au/user/4780/files/d6ab3ad2-47a2-42b9-ad9f-fcd385cda9cc" />
-<p>&emsp;&emsp;Hi, there 👏🏻 This is Sirius, a web developer 👨🏻‍💻</p>
+<p>&emsp;&emsp;Hi, there 👏🏻 This is rover, a web developer 👨🏻‍💻</p>
 <p>&emsp;&emsp;A passionate fan of programming, animate, movie, and traveling.</p>
 <p>&emsp;&emsp;I am passionate about computer science and the IT industry, aspiring to become an excellent independent developer.</p>
 <p>&emsp;&emsp;I want to write code until the world is filled with love.❤️</p>
