@@ -31,21 +31,21 @@
 ### Tech Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,redux,vite&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,redux,vite&perline=8&theme=light" />
-  <img alt="Frontend Stack" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,redux,vite&perline=8&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Credux%2Cvite&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Credux%2Cvite&perline=8&theme=light" />
+  <img alt="Frontend Stack" src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Credux%2Cvite&perline=8&theme=light" />
 </picture>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,py,nodejs,graphql,postgres,redis,docker,aws&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,py,nodejs,graphql,postgres,redis,docker,aws&perline=8&theme=light" />
-  <img alt="Backend and Cloud Stack" src="https://skillicons.dev/icons?i=go,py,nodejs,graphql,postgres,redis,docker,aws&perline=8&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cpy%2Cnodejs%2Cgraphql%2Cpostgres%2Credis%2Cdocker%2Caws&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Cpy%2Cnodejs%2Cgraphql%2Cpostgres%2Credis%2Cdocker%2Caws&perline=8&theme=light" />
+  <img alt="Backend and Cloud Stack" src="https://skillicons.dev/icons?i=go%2Cpy%2Cnodejs%2Cgraphql%2Cpostgres%2Credis%2Cdocker%2Caws&perline=8&theme=light" />
 </picture>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,idea,git,github,jest,linux&perline=6&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode,idea,git,github,jest,linux&perline=6&theme=light" />
-  <img alt="Developer Tooling" src="https://skillicons.dev/icons?i=vscode,idea,git,github,jest,linux&perline=6&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode%2Cidea%2Cgit%2Cgithub%2Cjest%2Clinux&perline=6&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode%2Cidea%2Cgit%2Cgithub%2Cjest%2Clinux&perline=6&theme=light" />
+  <img alt="Developer Tooling" src="https://skillicons.dev/icons?i=vscode%2Cidea%2Cgit%2Cgithub%2Cjest%2Clinux&perline=6&theme=light" />
 </picture>
 
 <br /><br />
