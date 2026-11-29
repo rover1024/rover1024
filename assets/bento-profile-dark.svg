@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 226" width="100%" fill="none">
+  <defs>
+    <linearGradient id="left-glow-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="right-glow-dark" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="left-clip-dark">
+      <rect x="0.5" y="0.5" width="491" height="225" rx="16" />
+    </clipPath>
+    <clipPath id="right-clip-dark">
+      <rect x="508.5" y="0.5" width="371" height="225" rx="16" />
+    </clipPath>
+  </defs>
+
+  <!-- Left Bento Tile: About Me -->
+  <g clip-path="url(#left-clip-dark)">
+    <rect x="0" y="0" width="492" height="226" rx="16" fill="#161b22" />
+    <rect x="0" y="0" width="492" height="226" fill="url(#left-glow-dark)" />
+
+    <!-- Eyebrow Pill -->
+    <rect x="28" y="24" width="84" height="22" rx="11" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+    <text x="70" y="38.5" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.4">
+      01 · ABOUT
+    </text>
+
+    <!-- Heading -->
+    <text x="28" y="74" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3">
+      About Me
+    </text>
+
+    <!-- Bullet Items -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">
+      <circle cx="33" cy="103" r="3.2" fill="#38bdf8" />
+      <text x="46" y="107">Full-Stack &amp; AI Engineer shipping fast web &amp; cloud products</text>
+
+      <circle cx="33" cy="133" r="3.2" fill="#818cf8" />
+      <text x="46" y="137">Frontend with <tspan fill="#f0f6fc" font-weight="600">TypeScript, React, Next.js &amp; Vue</tspan></text>
+
+      <circle cx="33" cy="163" r="3.2" fill="#34d399" />
+      <text x="46" y="167">Backend &amp; Infra with <tspan fill="#f0f6fc" font-weight="600">Go, Python, Node.js, Docker &amp; AWS</tspan></text>
+
+      <circle cx="33" cy="193" r="3.2" fill="#f472b6" />
+      <text x="46" y="197">Off-duty: <tspan fill="#9ca3af">anime, cinema &amp; traveling around the world</tspan></text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="491" height="225" rx="16" stroke="#30363d" stroke-width="1" />
+
+  <!-- Right Bento Tile: AI Engineering Stack -->
+  <g clip-path="url(#right-clip-dark)">
+    <rect x="508" y="0" width="372" height="226" rx="16" fill="#161b22" />
+    <rect x="508" y="0" width="372" height="226" fill="url(#right-glow-dark)" />
+
+    <!-- Eyebrow Pill -->
+    <rect x="534" y="24" width="102" height="22" rx="11" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+    <text x="585" y="38.5" text-anchor="middle" fill="#c084fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.4">
+      02 · AI STACK
+    </text>
+
+    <!-- Heading -->
+    <text x="534" y="74" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3">
+      AI-Native Workflow
+    </text>
+
+    <!-- Copilot Mini-Card 1: Claude Code -->
+    <g transform="translate(534, 90)">
+      <rect x="0" y="0" width="320" height="34" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+      <rect x="10" y="9" width="16" height="16" rx="5" fill="#D97757" fill-opacity="0.2" stroke="#D97757" stroke-width="1" />
+      <circle cx="18" cy="17" r="3.5" fill="#D97757" />
+      <text x="36" y="21.5" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Claude Code</text>
+      <text x="308" y="21" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Agentic Dev</text>
+    </g>
+
+    <!-- Copilot Mini-Card 2: OpenAI Codex -->
+    <g transform="translate(534, 132)">
+      <rect x="0" y="0" width="320" height="34" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+      <rect x="10" y="9" width="16" height="16" rx="5" fill="#10A37F" fill-opacity="0.2" stroke="#10A37F" stroke-width="1" />
+      <circle cx="18" cy="17" r="3.5" fill="#10A37F" />
+      <text x="36" y="21.5" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">OpenAI Codex</text>
+      <text x="308" y="21" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Code &amp; Tasks</text>
+    </g>
+
+    <!-- Copilot Mini-Card 3: Google Gemini -->
+    <g transform="translate(534, 174)">
+      <rect x="0" y="0" width="320" height="34" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+      <rect x="10" y="9" width="16" height="16" rx="5" fill="#4285F4" fill-opacity="0.2" stroke="#4285F4" stroke-width="1" />
+      <circle cx="18" cy="17" r="3.5" fill="#4285F4" />
+      <text x="36" y="21.5" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Google Gemini</text>
+      <text x="308" y="21" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Multimodal AI</text>
+    </g>
+  </g>
+  <rect x="508.5" y="0.5" width="371" height="225" rx="16" stroke="#30363d" stroke-width="1" />
+</svg>

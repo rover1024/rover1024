@@ -1,83 +1,119 @@
-<!-- dynamic typing effect -->
+<div align="center">
 
-<h1 align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=9742F7&center=true&width=435&lines=Hello%2C+There!+%F0%9F%91%8B;This+is+Keqing;+A+front-end+developer!" alt="Typing SVG" />
-  </a>
-</h1>
+<!-- Bento Row 1: Adaptive Hero Card -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="rover1024 hero banner" src="./assets/hero-light.svg" width="100%" />
+</picture>
 
-<!-- tech stack -->
+<!-- Dynamic Subtitle -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=30&lines=Hey%2C+I'm+rover+(%40rover1024)+%F0%9F%91%8B;Full-Stack+Engineer+%C2%B7+Frontend+%2B+Backend+%2B+AI;Shipping+daily+with+Claude+Code%2C+Codex+%26+Gemini" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=0284C7&center=true&vCenter=true&width=640&height=30&lines=Hey%2C+I'm+rover+(%40rover1024)+%F0%9F%91%8B;Full-Stack+Engineer+%C2%B7+Frontend+%2B+Backend+%2B+AI;Shipping+daily+with+Claude+Code%2C+Codex+%26+Gemini" />
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=0284C7&center=true&vCenter=true&width=640&height=30&lines=Hey%2C+I'm+rover+(%40rover1024)+%F0%9F%91%8B;Full-Stack+Engineer+%C2%B7+Frontend+%2B+Backend+%2B+AI;Shipping+daily+with+Claude+Code%2C+Codex+%26+Gemini" />
+</picture>
 
+<!-- Bento Row 2: Asymmetric About + AI Stack Cards -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-profile-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento-profile-light.svg" />
+  <img alt="About rover1024 and AI workflow" src="./assets/bento-profile-light.svg" width="100%" />
+</picture>
+
+</div>
+
+<br />
+
+<!-- Bento Row 3: Tech Stack Icon Dock -->
+<div align="center">
+
+### Tech Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,redux,vite&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,redux,vite&perline=8&theme=light" />
+  <img alt="Frontend Stack" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,redux,vite&perline=8&theme=light" />
+</picture>
+<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,py,nodejs,graphql,postgres,redis,docker,aws&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,py,nodejs,graphql,postgres,redis,docker,aws&perline=8&theme=light" />
+  <img alt="Backend and Cloud Stack" src="https://skillicons.dev/icons?i=go,py,nodejs,graphql,postgres,redis,docker,aws&perline=8&theme=light" />
+</picture>
+<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,idea,git,github,jest,linux&perline=6&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode,idea,git,github,jest,linux&perline=6&theme=light" />
+  <img alt="Developer Tooling" src="https://skillicons.dev/icons?i=vscode,idea,git,github,jest,linux&perline=6&theme=light" />
+</picture>
+
+<br /><br />
+
+<a href="https://claude.ai"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" /></a>
+&nbsp;
+<a href="https://openai.com"><img src="https://img.shields.io/badge/OpenAI_Codex-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" /></a>
+&nbsp;
+<a href="https://gemini.google.com"><img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
+
+</div>
+
+<br />
+
+<!-- Bento Row 4: GitHub Analytics Dashboard (Borderless Bento Cards) -->
+<div align="center">
+
+### GitHub Analytics
+
+<!-- Live Bento Pair -->
 <p align="center">
-<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/js-icon.svg" alt="js-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/ts-icon.svg" alt="ts-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/jest-icon.svg" alt="jest-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/react-icon.svg" alt="react-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/redux-icon.svg" alt="redux-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/graphql-icon.svg" alt="graphql-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/webpack-icon.svg" alt="webpack-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/github-icon.svg" alt="github-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/aws-icon.svg" alt="aws-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://github.com/sirius0486/photo/blob/main/svg/dynami/docker-icon.svg" alt="docker-icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=rover1024&show_icons=true&rank_icon=github&border_radius=14&bg_color=161b22&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=rover1024&show_icons=true&rank_icon=github&border_radius=14&bg_color=f6f8fa&border_color=d0d7de&title_color=0969da&icon_color=0969da&text_color=1f2328" />
+    <img width="48.5%" align="top" alt="rover1024 GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=rover1024&show_icons=true&rank_icon=github&border_radius=14&bg_color=f6f8fa&border_color=d0d7de&title_color=0969da&icon_color=0969da&text_color=1f2328" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rover1024&border_radius=14&background=161b22&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&currStreakNum=e6edf3&sideNums=e6edf3&sideLabels=8b949e&dates=8b949e" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=rover1024&border_radius=14&background=f6f8fa&border=d0d7de&stroke=d0d7de&ring=0969da&fire=0969da&currStreakLabel=0969da&currStreakNum=1f2328&sideNums=1f2328&sideLabels=656d76&dates=656d76" />
+    <img width="48.5%" align="top" alt="rover1024 GitHub Streak" src="https://streak-stats.demolab.com?user=rover1024&border_radius=14&background=f6f8fa&border=d0d7de&stroke=d0d7de&ring=0969da&fire=0969da&currStreakLabel=0969da&currStreakNum=1f2328&sideNums=1f2328&sideLabels=656d76&dates=656d76" />
+  </picture>
+</p>
+
+<!-- Action-Generated Repo SVGs (populated automatically on GitHub after first push) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/0-profile-details.svg" />
+    <img width="100%" alt="rover1024 Profile Summary" src="./profile-summary-card-output/default/0-profile-details.svg" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/js.webp" width="100" alt="javascript">
-  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/python.webp" width="100" alt="python">
-  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/react.webp" width="100" alt="react">
-  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/vue.webp" width="100" alt="vue">
-  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/github.webp" width="100" alt="github">
-  <img src="https://raw.githubusercontent.com/sirius0486/photo/main/svg/webp/vscode.webp" width="100"  alt="vscode">
-   <br><br>
-  <img src="https://github.com/sirius0486/photo/blob/main/svg/webp/goland.gif" width="300" alt="goland">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/2-most-commit-language.svg" />
+    <img width="48.5%" align="top" alt="Top Commit Languages" src="./profile-summary-card-output/default/2-most-commit-language.svg" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/4-productive-time.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/4-productive-time.svg" />
+    <img width="48.5%" align="top" alt="Productive Coding Hours" src="./profile-summary-card-output/default/4-productive-time.svg" />
+  </picture>
 </p>
-<br>
 
-<!-- About me -->
-
-##  🙋 Hello
-
-<table>
-<tr><td>
-
-### 🤺 About Me
-
-<img align="right" width="88" src="https://media.git.realestate.com.au/user/4780/files/d6ab3ad2-47a2-42b9-ad9f-fcd385cda9cc" />
-<p>&emsp;&emsp;Hi, there 👏🏻 This is rover, a web developer 👨🏻‍💻</p>
-<p>&emsp;&emsp;A passionate fan of programming, animate, movie, and traveling.</p>
-<p>&emsp;&emsp;I am passionate about computer science and the IT industry, aspiring to become an excellent independent developer.</p>
-<p>&emsp;&emsp;I want to write code until the world is filled with love.❤️</p>
-</td></tr>
-
-<tr>
-<td>
-
-</table>
-
-<!-- Github static -->
-<!-- 想要隐藏指定统计信息，你可以调用参数 ?hide=，其值用 , 分隔。 -->
-<!-- 选项：&hide=stars,commits,prs,issues,contribs -->
-
-
-<table>
-  <tr style="padding: 0">
-    <!-- GitHub Stats Card -->  
-    <td valign="top"><img height="200" src="https://github-readme-stats.vercel.app/api?username=sirius0486&show_icons=true&theme=vue"/></td>
-    <!-- GitHub Top Language Card -->
-    <td valign="top"><img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirius0486&layout=compact&hide=html&custom_title=Top%20Languages"/></td>
-  </tr>
-</table>
-
-
-<!-- gif -->
-
+<!-- Contribution Snake (generated to `output` branch by .github/workflows/snake.yml) -->
 <p align="center">
-    <img src="https://view.moezx.cc/images/2021/02/25/7217294a8cb992d37eceeb8f5a01d100.gif" height="200" width="250" align="center"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rover1024/rover1024/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rover1024/rover1024/output/github-snake.svg" />
+    <img width="100%" alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/rover1024/rover1024/output/github-snake.svg" />
+  </picture>
 </p>
 
-<!-- split -->
-<img width="200%" src="https://cdn.jsdelivr.net/gh/Roozenlz/Roozenlz/assets/images/hr.gif" />
+<br />
 
+<sub>Code with curiosity — until the world is filled with love. ❤️</sub>
 
-<!-- awesome Github profile share links -->
-<!-- 1. https://zzetao.github.io/awesome-github-profile/ -->
-<!-- 2. knightyun.github.io -->
+</div>
