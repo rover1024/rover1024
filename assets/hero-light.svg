@@ -72,23 +72,24 @@
     </g>
 
     <!-- Right Bento Terminal Spec Card -->
-    <g transform="translate(534, 34)">
-      <rect x="0" y="0" width="306" height="152" rx="12" fill="#ffffff" fill-opacity="0.95" stroke="#d0d7de" stroke-width="1" />
+    <g transform="translate(534, 26)">
+      <rect x="0" y="0" width="306" height="168" rx="12" fill="#ffffff" fill-opacity="0.95" stroke="#d0d7de" stroke-width="1" />
       <!-- Window dots -->
-      <circle cx="18" cy="18" r="4.5" fill="#ef4444" opacity="0.85" />
-      <circle cx="34" cy="18" r="4.5" fill="#f59e0b" opacity="0.85" />
-      <circle cx="50" cy="18" r="4.5" fill="#10b981" opacity="0.85" />
-      <text x="288" y="21" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">
+      <circle cx="18" cy="17" r="4.5" fill="#ef4444" opacity="0.85" />
+      <circle cx="34" cy="17" r="4.5" fill="#f59e0b" opacity="0.85" />
+      <circle cx="50" cy="17" r="4.5" fill="#10b981" opacity="0.85" />
+      <text x="288" y="20" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">
         rover.config.ts
       </text>
-      <line x1="0" y1="34" x2="306" y2="34" stroke="#e2e8f0" stroke-width="1" />
+      <line x1="0" y1="32" x2="306" y2="32" stroke="#e2e8f0" stroke-width="1" />
 
-      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
-        <text x="16" y="57" fill="#7c3aed">const <tspan fill="#0f172a">profile</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#475569">{</tspan></text>
-        <text x="28" y="78" fill="#0369a1">role<tspan fill="#94a3b8">: </tspan><tspan fill="#0f766e">"Full-Stack &amp; AI"</tspan><tspan fill="#94a3b8">,</tspan></text>
-        <text x="28" y="99" fill="#0369a1">web<tspan fill="#94a3b8">:  </tspan><tspan fill="#b45309">["React", "Next", "Vue"]</tspan><tspan fill="#94a3b8">,</tspan></text>
-        <text x="28" y="120" fill="#0369a1">ai<tspan fill="#94a3b8">:   </tspan><tspan fill="#15803d">["Claude", "Codex", "Gemini"]</tspan></text>
-        <text x="16" y="140" fill="#475569">}<tspan fill="#94a3b8">;</tspan></text>
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" xml:space="preserve">
+        <text x="16" y="53" fill="#7c3aed">const <tspan fill="#0f172a">profile</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#475569">{</tspan></text>
+        <text x="28" y="73" fill="#0369a1">role<tspan fill="#94a3b8">:    </tspan><tspan fill="#0f766e">"Full-Stack &amp; AI"</tspan><tspan fill="#94a3b8">,</tspan></text>
+        <text x="28" y="93" fill="#0369a1">web<tspan fill="#94a3b8">:     </tspan><tspan fill="#b45309">["React", "Next", "Vue"]</tspan><tspan fill="#94a3b8">,</tspan></text>
+        <text x="28" y="113" fill="#0369a1">backend<tspan fill="#94a3b8">: </tspan><tspan fill="#7c3aed">["Node", "Python", "Go"]</tspan><tspan fill="#94a3b8">,</tspan></text>
+        <text x="28" y="133" fill="#0369a1">ai<tspan fill="#94a3b8">:      </tspan><tspan fill="#15803d">["Claude", "Codex", "Gemini"]</tspan></text>
+        <text x="16" y="153" fill="#475569">}<tspan fill="#94a3b8">;</tspan></text>
       </g>
     </g>
   </g>
